@@ -6,13 +6,13 @@ permalink: /gpa-resources/
 
 <section id="opening">
   <p>
-    I created this page after my diagnosis with Granulomatosis with Polyangiitis (GPA) in 2019. When you’re handed a rare autoimmune diagnosis, you quickly find yourself drowning in scattered medical journals and obscure acronyms. This is my personal clearinghouse for trustworthy research, treatment guidelines, and plain-language summaries I actually rely on.
+    I created this page after my diagnosis with Granulomatosis with Polyangiitis (GPA) in 2019. When you’re handed a rare autoimmune diagnosis, you quickly find yourself drowning in scattered medical journals and obscure acronyms. This is my personal clearinghouse for trustworthy research, treatment guidelines, and plain-language summaries I actually rely on. I am 40 this year, and my focus here is people around my age.
   </p>
   <p>
     <em>Disclaimer: I am not a medical professional. Every decision about your health belongs with you and your care team. This page is purely educational.</em>
   </p>
   <p>
-    <strong>Last updated: November 4, 2026.</strong> Every link and study on this page was checked on that date.
+    <strong>Last updated: November 10, 2026.</strong> Every link and study on this page was checked November 4, 2026.
   </p>
 </section>
 
@@ -25,6 +25,7 @@ permalink: /gpa-resources/
     <li><a href="#patient-support">Support &amp; Organizations</a></li>
     <li><a href="#research-guidelines">Guidelines &amp; Treatments</a></li>
     <li><a href="#stenosis">GPA &amp; Subglottic Stenosis</a></li>
+    <li><a href="#dapsone-methemoglobinemia">Dapsone &amp; Methemoglobinemia</a></li>
     <li><a href="#news-research">News &amp; Research Updates</a></li>
     <li><a href="#resources">Trusted Resources</a></li>
   </ul>
@@ -69,7 +70,6 @@ permalink: /gpa-resources/
 
   <h3>Reducing steroids: avacopan</h3>
   <ul>
-    <li><a href="https://doi.org/10.1093/rheumatology/keaf122" target="_blank" rel="noopener noreferrer"><strong>Avacopan in patients aged 65 and older (ADVOCATE trial analysis):</strong></a> Geetha et al., Rheumatology, 2025. In older patients, avacopan worked as well as a prednisone taper for remission and sustained remission, with much lower steroid doses and less steroid toxicity. <a href="https://pubmed.ncbi.nlm.nih.gov/40037556/" target="_blank" rel="noopener noreferrer">PubMed</a> | <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12107037/" target="_blank" rel="noopener noreferrer">PMC</a></li>
     <li><a href="https://doi.org/10.1136/rmdopen-2025-005743" target="_blank" rel="noopener noreferrer"><strong>Avacopan with cyclophosphamide (ADVOCATE subgroup):</strong></a> Geetha et al., RMD Open, 2025. Avacopan gave similar remission rates to a prednisone taper, with fewer relapses, faster kidney improvement, and lower steroid toxicity, showing avacopan works alongside cyclophosphamide, not only with rituximab. <a href="https://pubmed.ncbi.nlm.nih.gov/41052893/" target="_blank" rel="noopener noreferrer">PubMed</a> | <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12506455/" target="_blank" rel="noopener noreferrer">PMC</a></li>
   </ul>
 
@@ -88,13 +88,32 @@ permalink: /gpa-resources/
     <li><a href="https://doi.org/10.1002/lary.70249" target="_blank" rel="noopener noreferrer"><strong>Immunosuppression and surgery-free interval in GPA airway stenosis:</strong></a> Torres et al., The Laryngoscope, 2026. In 55 patients followed a median 10.2 years, time without needing another airway procedure averaged 45 months during therapeutic rituximab exposure or remission, versus 20 months otherwise. <a href="https://pubmed.ncbi.nlm.nih.gov/41178694/" target="_blank" rel="noopener noreferrer">PubMed</a> | <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12993087/" target="_blank" rel="noopener noreferrer">PMC</a></li>
     <li><a href="https://doi.org/10.1055/a-2357-8895" target="_blank" rel="noopener noreferrer"><strong>Balloon dilatation of subglottic stenoses, especially in GPA:</strong></a> Wichmann et al., Laryngorhinootologie, 2025 (article text in German; abstract available in English). In 14 patients, balloon dilation improved breathing and health scores for all patients after the first procedure; narrower stenoses under 4 mm needed only one procedure, while 12 mm balloons meant repeated treatments. <a href="https://pubmed.ncbi.nlm.nih.gov/38996431/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
     <li><a href="https://doi.org/10.1002/lary.70167" target="_blank" rel="noopener noreferrer"><strong>C-reactive protein values in idiopathic and autoimmune subglottic stenosis:</strong></a> Neevel et al., The Laryngoscope, 2026. In 59 idiopathic and 47 GPA-related stenosis patients, CRP was mildly elevated in many patients and high CRP was more frequent in GPA-related stenosis, but CRP at presentation did not predict recurrence, so it is not a useful warning marker for relapse. <a href="https://pubmed.ncbi.nlm.nih.gov/40990336/" target="_blank" rel="noopener noreferrer">PubMed</a> | <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12913726/" target="_blank" rel="noopener noreferrer">PMC</a></li>
-    <li><a href="https://doi.org/10.3390/jcm14051532" target="_blank" rel="noopener noreferrer"><strong>A 28-year-old man with stridor and dyspnea (case report, single patient):</strong></a> Bertuccio et al., Journal of Clinical Medicine, 2025. A single patient with GPA confined to tracheobronchial stenosis was treated with rigid bronchoscopy plus systemic immunosuppression and stayed in remission at two years. This illustrates combined airway plus systemic treatment but proves nothing on its own. <a href="https://pubmed.ncbi.nlm.nih.gov/40095461/" target="_blank" rel="noopener noreferrer">PubMed</a> | <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11900471/" target="_blank" rel="noopener noreferrer">PMC</a></li>
   </ul>
+</section>
+
+<section id="dapsone-methemoglobinemia">
+  <h2>A side effect worth knowing: dapsone and methemoglobinemia</h2>
+  <p>
+    Dapsone is often prescribed to prevent Pneumocystis pneumonia (PJP) during immunosuppressive treatment such as rituximab or cyclophosphamide. One known side effect is methemoglobinemia, in which hemoglobin carries oxygen less effectively. It can cause fatigue, shortness of breath, headache, dizziness, or bluish lips and skin, and it is easy to miss because a pulse oximeter reading can look misleadingly reassuring.
+  </p>
+  <p>
+    This is not a rare reaction. Dapsone is the single most common drug cause of acquired methemoglobinemia, accounting for 42% of cases in one 138-case series, and studies of patients receiving dapsone for PJP prophylaxis have found documented methemoglobinemia in roughly 18 to 20% of patients, often mild. Risk rises with higher doses and longer use. G6PD deficiency must be ruled out before starting dapsone, because of the separate risk of hemolytic anemia.
+  </p>
+  <p>
+    I experienced this myself during treatment, which is why it is here. If you develop these symptoms while on dapsone, contact your care team promptly. Stopping the drug is the first step, and in more severe cases methylene blue treatment is used.
+  </p>
+  <p>
+    Sources: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10847900/" target="_blank" rel="noopener noreferrer">Alhusari et al., Cureus, 2024</a>; <a href="https://idmp.ucsf.edu/content/pneumocystis-prophylaxis" target="_blank" rel="noopener noreferrer">UCSF Pneumocystis prophylaxis guidance</a>.
+  </p>
 </section>
 
 <section id="news-research">
   <h2>News &amp; Research Updates</h2>
-  <p><strong>Updated November 4, 2026:</strong> this update added peer-reviewed studies from 2024-2026 across the guidelines, maintenance, steroid-sparing, and stenosis sections above, and corrected several older links and descriptions.</p>
+  <p><strong>Updated November 4, 2026:</strong> this update added peer-reviewed studies from 2024-2026 across the guidelines, maintenance, steroid-sparing, and stenosis sections above, corrected several older links and descriptions, restored a working Mayo Clinic link, and added a note on dapsone and methemoglobinemia.</p>
+
+  <p><strong>Updated November 9, 2026:</strong> removed the avacopan study focused on patients aged 65 and older, to keep this page focused on people around my age.</p>
+
+  <p><strong>Updated November 10, 2026:</strong> removed the Bertuccio single-patient case report.</p>
 
   <article class="update-card">
     <h3>Long-Term Rituximab Outcomes in GPA</h3>
@@ -105,6 +124,7 @@ permalink: /gpa-resources/
 <section id="resources">
   <h2>Trusted Portals</h2>
   <ul>
+    <li><a href="https://www.mayoclinic.org/diseases-conditions/granulomatosis-with-polyangiitis/symptoms-causes/syc-20351088" target="_blank" rel="noopener noreferrer">Mayo Clinic: Granulomatosis with polyangiitis, symptoms and causes</a>: Patient-friendly overview of symptoms, causes, risk factors, and complications, by Mayo Clinic Staff (January 14, 2025).</li>
     <li><a href="https://vasculitisfoundation.org/education/vasculitis-types/granulomatosis-with-polyangiitis/" target="_blank" rel="noopener noreferrer">Vasculitis Foundation Education</a>: Deep dives into disease mechanics and doctor-visit prep, including treatment options such as rituximab, cyclophosphamide, and avacopan.</li>
     <li><a href="https://rarediseases.org/rare-diseases/granulomatosis-with-polyangiitis/" target="_blank" rel="noopener noreferrer">NORD Rare Disease Database</a>: Technical yet accessible overview. Note: this page was last updated June 24, 2020, so it works as a disease overview but its treatment content predates newer options such as avacopan.</li>
   </ul>
