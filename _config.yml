@@ -20,6 +20,8 @@ plugins:
 navigation:
   - title: writing
     url: /blog/
+  - title: book reviews
+    url: /book-reviews/
   - title: log
     url: /log/
   - title: about

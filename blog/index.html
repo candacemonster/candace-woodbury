@@ -9,6 +9,7 @@ permalink: /blog/
 
   <div class="blog-feed">
   {% for post in site.posts %}
+    {% unless post.categories contains 'book-reviews' %}
     <article class="blog-entry">
       <header class="blog-header">
         <span class="blog-date">{{ post.date | date: "%B %d, %Y" }}</span>
@@ -21,6 +22,7 @@ permalink: /blog/
       <p class="blog-body">{{ post.excerpt | strip_html | truncatewords: 40 }}</p>
     </article>
     <hr class="blog-divider">
+    {% endunless %}
   {% endfor %}
   </div>
 </div>
