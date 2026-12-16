@@ -12,4 +12,4 @@ the rest is mine. i keep some corners of the internet quieter than others, and t
 
 ### contact
 
-i technically exist at [hello@candacewoodbury.com](mailto:hello@candacewoodbury.com). i answer when i answer. assume i am outside, reading, or being held hostage by a dog.
+i technically exist on social media, but barely. you can try to reach me at [hello@candacewoodbury.com](mailto:hello@candacewoodbury.com). i answer when i answer. assume i am outside, reading, or being held hostage by a dog.
