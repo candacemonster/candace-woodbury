@@ -1,5 +1,5 @@
 title: candace woodbury
-description: essays from the ongoing experiment of being alive, occasionally convinced it’s working.
+description: i write. i read. i post when i feel like it.
 url: "https://candacewoodbury.com"
 baseurl: ""
 
@@ -22,8 +22,6 @@ navigation:
     url: /blog/
   - title: book reviews
     url: /book-reviews/
-  - title: log
-    url: /log/
   - title: about
     url: /about/
 

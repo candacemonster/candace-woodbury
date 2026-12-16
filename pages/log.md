@@ -2,14 +2,13 @@
 layout: default
 title: log
 permalink: /log/
+sitemap: false
 ---
 
 <div class="blog-page log-page">
   <h1>Log</h1>
 
   <p class="log-intro"><em>An ongoing chronicle of dispatches, slices, trails, and cultural inputs.</em></p>
-
-  <hr>
 
   <div class="travelers-log">
   {% assign log_entries = site.data.log | sort: "date" | reverse %}
@@ -35,7 +34,6 @@ permalink: /log/
         <p class="log-disclosure">worldcat is informational. bookshop and amazon links are affiliate links; i may earn a small commission if you buy through them, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
       {% endif %}
     </article>
-    <hr class="log-divider">
   {% endfor %}
   </div>
 </div>

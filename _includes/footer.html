@@ -2,12 +2,13 @@
   <div class="site-footer-inner">
     <div class="site-footer-meta">
       <span>© {{ 'now' | date: "%Y" }} candace woodbury</span>
-      <a href="{{ '/privacy/' | relative_url }}">privacy & disclosures</a>
+      <a href="{{ '/privacy/' | relative_url }}">privacy &amp; disclosures</a>
     </div>
-    <div class="site-footer-links">
-      <a href="{{ '/gpa-resources/' | relative_url }}">GPA resources</a>
+    <nav class="site-footer-links" aria-label="elsewhere">
       <a href="{{ '/candid-nook/' | relative_url }}">candid nook</a>
-      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
-    </div>
+      <a href="https://www.goodreads.com/user/show/206040897?ref_src=ios_share">goodreads</a>
+      <a href="https://fable.co/fabler/candace-woodbury-134765144929?referralID=ZUqGIqqxvh">fable</a>
+      <a href="{{ '/feed.xml' | relative_url }}">rss</a>
+    </nav>
   </div>
 </footer>

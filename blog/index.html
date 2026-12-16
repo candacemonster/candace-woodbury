@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Writing & Essays
+title: writing
 permalink: /blog/
 ---
 
 <div class="blog-page">
-  <h1>Writing</h1>
+  <h1>writing</h1>
 
   <div class="blog-feed">
   {% for post in site.posts %}
@@ -21,7 +21,6 @@ permalink: /blog/
 
       <p class="blog-body">{{ post.excerpt | strip_html | truncatewords: 40 }}</p>
     </article>
-    <hr class="blog-divider">
     {% endunless %}
   {% endfor %}
   </div>
