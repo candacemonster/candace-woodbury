@@ -1,19 +1,19 @@
 ---
 layout: page
-title: "Candid Nook: Book Reviews"
+title: "candid nook"
 permalink: /book-reviews/
 ---
 
-I read because I love it. This is where I write about the books that stay with me after I close them, the ones I press into other people's hands, and the ones I argue with a little. No schedule, no assignments, just books I felt like talking about.
+i read because i love it. these are the books that stayed, the ones i press into other people's hands, and the ones i argued with a little. no schedule. no assignments.
 
 <p class="book-links">
-  <a href="https://candidnook.com/">Buy the books at my Bookshop</a> ·
-  <a href="https://a.co/d/07e8XqkY">My Amazon storefront</a> ·
-  <a href="https://www.goodreads.com/user/show/206040897?ref_src=ios_share">Goodreads</a> ·
-  <a href="https://fable.co/fabler/candace-woodbury-134765144929?referralID=ZUqGIqqxvh">Fable</a>
+  <a href="https://candidnook.com/">buy the books at my bookshop</a> ·
+  <a href="https://a.co/d/07e8XqkY">my amazon storefront</a> ·
+  <a href="https://www.goodreads.com/user/show/206040897?ref_src=ios_share">goodreads</a> ·
+  <a href="https://fable.co/fabler/candace-woodbury-134765144929?referralID=ZUqGIqqxvh">fable</a>
 </p>
 
-<p class="book-note">Bookshop and Amazon links are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. My book lists live on the <a href="{{ '/candid-nook/' | relative_url }}">Candid Nook shop page</a>.</p>
+<p class="book-note">bookshop and amazon links are affiliate links. if you buy through them, i may earn a small commission at no extra cost to you. my book lists live on the <a href="{{ '/candid-nook/' | relative_url }}">candid nook shop page</a>.</p>
 
 <div class="blog-page">
   <div class="blog-feed">
@@ -31,10 +31,9 @@ I read because I love it. This is where I write about the books that stay with m
 
       <p class="blog-body">{{ post.excerpt | strip_html | truncatewords: 40 }}</p>
     </article>
-    <hr class="blog-divider">
     {% endfor %}
   {% else %}
-    <p>No reviews yet. The first one is on its way.</p>
+    <p>no reviews yet.</p>
   {% endif %}
   </div>
 </div>
