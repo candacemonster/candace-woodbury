@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "still no matching furniture"
+title: "six months of forty"
 date: 2026-11-06
 tags: [life, observation]
 affiliates: false
