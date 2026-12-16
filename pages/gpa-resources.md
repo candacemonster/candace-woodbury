@@ -6,7 +6,7 @@ permalink: /gpa-resources/
 
 <section id="opening">
   <p>
-    I created this page after my diagnosis with Granulomatosis with Polyangiitis (GPA) in 2019. When you’re handed a rare autoimmune diagnosis, you quickly find yourself drowning in scattered medical journals and obscure acronyms. This is my personal clearinghouse for trustworthy research, treatment guidelines, and plain-language summaries I actually rely on. I am 40 this year, and my focus here is people around my age.
+    I created this page after my diagnosis with granulomatosis with polyangiitis (GPA) in 2019. When you’re handed a rare autoimmune diagnosis, you quickly find yourself drowning in scattered medical journals and obscure acronyms. This is my personal clearinghouse for trustworthy research, treatment guidelines, and plain-language summaries I actually rely on. I am 40 this year, and my focus here is people around my age.
   </p>
   <p>
     <em>Disclaimer: I am not a medical professional. Every decision about your health belongs with you and your care team. This page is purely educational.</em>
@@ -27,7 +27,7 @@ permalink: /gpa-resources/
     <li><a href="#stenosis">GPA &amp; Subglottic Stenosis</a></li>
     <li><a href="#dapsone-methemoglobinemia">Dapsone &amp; Methemoglobinemia</a></li>
     <li><a href="#news-research">News &amp; Research Updates</a></li>
-    <li><a href="#resources">Trusted Resources</a></li>
+    <li><a href="#resources">Trusted Portals</a></li>
   </ul>
 </nav>
 
@@ -36,7 +36,7 @@ permalink: /gpa-resources/
 <section id="what-is-gpa">
   <h2>What is GPA?</h2>
   <p>
-    Granulomatosis with Polyangiitis is a rare autoimmune disease causing inflammation in small- to medium-sized blood vessels, most commonly affecting the sinuses, lungs, and kidneys. While serious, early diagnosis and targeted therapies allow many people to achieve long-term remission.
+    Granulomatosis with polyangiitis is a rare autoimmune disease causing inflammation in small- to medium-sized blood vessels, most commonly affecting the sinuses, lungs, and kidneys. While serious, early diagnosis and targeted therapies allow many people to achieve long-term remission.
   </p>
 </section>
 
@@ -75,7 +75,7 @@ permalink: /gpa-resources/
 
   <h3>Real-world evidence</h3>
   <ul>
-    <li><a href="https://doi.org/10.3390/jcm14217884" target="_blank" rel="noopener noreferrer"><strong>GPA in a Polish tertiary centre, 2010-2025:</strong></a> Hus et al., Journal of Clinical Medicine, 2025. In 50 GPA patients, ear-nose-throat disease was very common (rhinosinusitis 76.0 percent, subglottic stenosis 34.0 percent), and practice shifted over time toward rituximab-based treatment, steroid minimisation, and early avacopan use. <a href="https://pubmed.ncbi.nlm.nih.gov/41227282/" target="_blank" rel="noopener noreferrer">PubMed</a> | <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12607949/" target="_blank" rel="noopener noreferrer">PMC</a></li>
+    <li><a href="https://doi.org/10.3390/jcm14217884" target="_blank" rel="noopener noreferrer"><strong>GPA in a Polish tertiary center, 2010 to 2025:</strong></a> Hus et al., Journal of Clinical Medicine, 2025. In 50 GPA patients, ear, nose, and throat disease was very common (rhinosinusitis 76.0 percent, subglottic stenosis 34.0 percent), and practice shifted over time toward rituximab-based treatment, steroid minimization, and early avacopan use. <a href="https://pubmed.ncbi.nlm.nih.gov/41227282/" target="_blank" rel="noopener noreferrer">PubMed</a> | <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12607949/" target="_blank" rel="noopener noreferrer">PMC</a></li>
     <li><a href="https://clinicaltrials.gov" target="_blank" rel="noopener noreferrer"><strong>ClinicalTrials.gov:</strong></a> Search <em>"granulomatosis with polyangiitis"</em> to monitor active clinical studies and CAR-T trials.</li>
   </ul>
 </section>
@@ -86,7 +86,7 @@ permalink: /gpa-resources/
   <ul>
     <li><a href="https://doi.org/10.1093/rheumatology/keag107" target="_blank" rel="noopener noreferrer"><strong>Clinical outcomes of subglottic stenosis in GPA (STOP-GPA, international multicentre study):</strong></a> Gallina et al., Rheumatology, 2026. In 89 GPA patients with subglottic stenosis, 54 percent had two or more flares; systemic immunosuppression meant fewer relapses than local treatment alone, cyclophosphamide induction gave the longest relapse-free survival, and steroid-only treatment meant more relapses. <a href="https://pubmed.ncbi.nlm.nih.gov/41734284/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
     <li><a href="https://doi.org/10.1002/lary.70249" target="_blank" rel="noopener noreferrer"><strong>Immunosuppression and surgery-free interval in GPA airway stenosis:</strong></a> Torres et al., The Laryngoscope, 2026. In 55 patients followed a median 10.2 years, time without needing another airway procedure averaged 45 months during therapeutic rituximab exposure or remission, versus 20 months otherwise. <a href="https://pubmed.ncbi.nlm.nih.gov/41178694/" target="_blank" rel="noopener noreferrer">PubMed</a> | <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12993087/" target="_blank" rel="noopener noreferrer">PMC</a></li>
-    <li><a href="https://doi.org/10.1055/a-2357-8895" target="_blank" rel="noopener noreferrer"><strong>Balloon dilatation of subglottic stenoses, especially in GPA:</strong></a> Wichmann et al., Laryngorhinootologie, 2025 (article text in German; abstract available in English). In 14 patients, balloon dilation improved breathing and health scores for all patients after the first procedure; narrower stenoses under 4 mm needed only one procedure, while 12 mm balloons meant repeated treatments. <a href="https://pubmed.ncbi.nlm.nih.gov/38996431/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
+    <li><a href="https://doi.org/10.1055/a-2357-8895" target="_blank" rel="noopener noreferrer"><strong>Balloon dilation of subglottic stenoses, especially in GPA:</strong></a> Wichmann et al., Laryngorhinootologie, 2025 (article text in German; abstract available in English). In 14 patients, balloon dilation improved breathing and health scores for all patients after the first procedure; narrower stenoses under 4 mm needed only one procedure, while 12 mm balloons meant repeated treatments. <a href="https://pubmed.ncbi.nlm.nih.gov/38996431/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
     <li><a href="https://doi.org/10.1002/lary.70167" target="_blank" rel="noopener noreferrer"><strong>C-reactive protein values in idiopathic and autoimmune subglottic stenosis:</strong></a> Neevel et al., The Laryngoscope, 2026. In 59 idiopathic and 47 GPA-related stenosis patients, CRP was mildly elevated in many patients and high CRP was more frequent in GPA-related stenosis, but CRP at presentation did not predict recurrence, so it is not a useful warning marker for relapse. <a href="https://pubmed.ncbi.nlm.nih.gov/40990336/" target="_blank" rel="noopener noreferrer">PubMed</a> | <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12913726/" target="_blank" rel="noopener noreferrer">PMC</a></li>
   </ul>
 </section>
@@ -97,7 +97,7 @@ permalink: /gpa-resources/
     Dapsone is often prescribed to prevent Pneumocystis pneumonia (PJP) during immunosuppressive treatment such as rituximab or cyclophosphamide. One known side effect is methemoglobinemia, in which hemoglobin carries oxygen less effectively. It can cause fatigue, shortness of breath, headache, dizziness, or bluish lips and skin, and it is easy to miss because a pulse oximeter reading can look misleadingly reassuring.
   </p>
   <p>
-    This is not a rare reaction. Dapsone is the single most common drug cause of acquired methemoglobinemia, accounting for 42% of cases in one 138-case series, and studies of patients receiving dapsone for PJP prophylaxis have found documented methemoglobinemia in roughly 18 to 20% of patients, often mild. Risk rises with higher doses and longer use. G6PD deficiency must be ruled out before starting dapsone, because of the separate risk of hemolytic anemia.
+    This is not a rare reaction. Dapsone is the single most common drug cause of acquired methemoglobinemia, accounting for 42 percent of cases in one 138-case series, and studies of patients receiving dapsone for PJP prophylaxis have found documented methemoglobinemia in roughly 18 to 20 percent of patients, often mild. Risk rises with higher doses and longer use. G6PD deficiency must be ruled out before starting dapsone, because of the separate risk of hemolytic anemia.
   </p>
   <p>
     I experienced this myself during treatment, which is why it is here. If you develop these symptoms while on dapsone, contact your care team promptly. Stopping the drug is the first step, and in more severe cases methylene blue treatment is used.
@@ -109,7 +109,7 @@ permalink: /gpa-resources/
 
 <section id="news-research">
   <h2>News &amp; Research Updates</h2>
-  <p><strong>Updated November 4, 2026:</strong> this update added peer-reviewed studies from 2024-2026 across the guidelines, maintenance, steroid-sparing, and stenosis sections above, corrected several older links and descriptions, restored a working Mayo Clinic link, and added a note on dapsone and methemoglobinemia.</p>
+  <p><strong>Updated November 4, 2026:</strong> this update added peer-reviewed studies from 2024 to 2026 across the guidelines, maintenance, steroid-sparing, and stenosis sections above, corrected several older links and descriptions, restored a working Mayo Clinic link, and added a note on dapsone and methemoglobinemia.</p>
 
   <p><strong>Updated November 9, 2026:</strong> removed the avacopan study focused on patients aged 65 and older, to keep this page focused on people around my age.</p>
 

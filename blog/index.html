@@ -13,7 +13,7 @@ permalink: /blog/
     {% unless post.categories contains 'book-reviews' %}
     <article class="blog-entry">
       <header class="blog-header">
-        <span class="blog-date">{{ post.date | date: "%B %d, %Y" }}</span>
+        <span class="blog-date">{{ post.date | date: "%B %-d, %Y" }}</span>
       </header>
 
       <h2 class="blog-title">

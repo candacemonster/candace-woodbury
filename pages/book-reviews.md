@@ -26,7 +26,7 @@ i read because i love it. these are the books that stayed, the ones i press into
     {% for post in reviews %}
     <article class="blog-entry">
       <header class="blog-header">
-        <span class="blog-date">{{ post.date | date: "%B %d, %Y" }}</span>
+        <span class="blog-date">{{ post.date | date: "%B %-d, %Y" }}</span>
       </header>
 
       <h2 class="blog-title">

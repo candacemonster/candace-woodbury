@@ -6,16 +6,16 @@ sitemap: false
 ---
 
 <div class="blog-page log-page">
-  <h1>Log</h1>
+  <h1>log</h1>
 
-  <p class="log-intro"><em>An ongoing chronicle of dispatches, slices, trails, and cultural inputs.</em></p>
+  <p class="log-intro"><em>an ongoing chronicle of dispatches, slices, trails, and cultural inputs.</em></p>
 
   <div class="travelers-log">
   {% assign log_entries = site.data.log | sort: "date" | reverse %}
   {% for item in log_entries %}
     <article class="log-entry">
       <header class="log-header">
-        <span class="log-date">{{ item.date | date: "%B %d, %Y" }}</span>
+        <span class="log-date">{{ item.date | date: "%B %-d, %Y" }}</span>
         {% if item.location %}<span class="log-location">- {{ item.location }}</span>{% endif %}
         {% if item.tag %}<span class="log-tag">[{{ item.tag }}]</span>{% endif %}
       </header>
